@@ -1,0 +1,15 @@
+# Game data is never committed: bring your own disc
+game/
+work/
+*.iso
+*.gcm
+*.rvz
+*.dol
+*.rel
+*.elf
+add0*dat*.bin
+*.dmp
+__pycache__/
+*.pyc
+build/
+out/
