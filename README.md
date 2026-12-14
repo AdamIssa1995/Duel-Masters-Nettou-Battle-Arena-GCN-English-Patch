@@ -13,7 +13,7 @@ Original game: Takara, 2003, game ID `GDUJA7`. This is an unofficial fan transla
 
 ## Applying the patch
 
-Download `dm_nettou_en.xdelta` from the Releases page and apply it with any xdelta patcher
+Download [`release/dm_nettou_en.xdelta`](release/dm_nettou_en.xdelta) (also on the Releases page) and apply it with any xdelta patcher
 (Delta Patcher, xdelta UI, or `xdelta3`) to a clean dump of the Japanese disc:
 
 | | |
